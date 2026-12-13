@@ -1,0 +1,10 @@
+# Python 3.11. Both macOS architectures have wheels for these versions.
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+PySide6==6.8.3
+# MediaPipe imports JAX. Pin the last widely compatible macOS Intel/ARM series.
+jax==0.4.30
+jaxlib==0.4.30
+scipy==1.13.1
+protobuf==4.25.8

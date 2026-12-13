@@ -1,0 +1,12 @@
+gaze_seconds = 15.0
+phone_seconds = 2.0
+recovery_seconds = 3.0
+alarm_volume = 35
+camera_fps = 15
+phone_confidence = 0.60
+away_alerts = false
+webcam_preview = false
+popup_alerts = true
+audio_alerts = true
+menu_bar = false
+notifications = false
